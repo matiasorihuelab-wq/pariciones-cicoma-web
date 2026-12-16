@@ -10,10 +10,10 @@
   "location": {
     "name": "CICOMA"
   },
-  "analyzed_at": "2026-10-15T00:14:42.225975+00:00",
-  "forecast_run_date": "2026-10-14",
-  "imported_at": "2026-10-14T21:48:03.487545-03:00",
-  "forecast_age_hours": 0.56,
+  "analyzed_at": "2026-12-16T04:50:10.031822+00:00",
+  "forecast_run_date": "2026-12-16",
+  "imported_at": "2026-12-16T12:24:00.949122-03:00",
+  "forecast_age_hours": 10.56,
   "update_status": {
     "state": "ACTUALIZADO",
     "stale": false,
@@ -83,75 +83,195 @@
   ],
   "days": [
     {
-      "date": "2026-10-14",
+      "date": "2026-12-16",
+      "risk_category": "NO_DETERMINADO",
+      "display_risk_category": "RIESGO PENDIENTE DE REVISIÓN",
+      "ci_min": null,
+      "ci_max": null,
+      "ci_interval": "NO DETERMINADO",
+      "ci_unit": "kJ/m2/h",
+      "confidence": 0.0,
+      "requires_review": true,
+      "automatic_use": false,
+      "image_url": "https://www.inia.uy/sites/default/files/gras/contenidogras/Reportes/agroclima/AlertaOvinos/WRF/Chill_wrf20261216.png",
+      "expected_ewes_lambing": null,
+      "expected_lambs_born": null,
+      "lambs_in_first_72h_on_date": 0.0,
+      "modules": [
+        {
+          "code": "INTENSIVO",
+          "name": "INTENSIVO",
+          "expected_ewes_lambing": null,
+          "expected_lambs_born": null,
+          "lambs_in_first_72h_on_date": 0.0,
+          "in_lambing_window": false
+        },
+        {
+          "code": "DOHNE",
+          "name": "MERINO DOHNE",
+          "expected_ewes_lambing": null,
+          "expected_lambs_born": null,
+          "lambs_in_first_72h_on_date": 0.0,
+          "in_lambing_window": false
+        },
+        {
+          "code": "MA",
+          "name": "MERINO AUSTRALIANO",
+          "expected_ewes_lambing": null,
+          "expected_lambs_born": null,
+          "lambs_in_first_72h_on_date": 0.0,
+          "in_lambing_window": false
+        }
+      ],
+      "cohort_72h": {
+        "description": "Corderos esperados expuestos a condiciones ambientales de riesgo durante sus primeras 72 horas.",
+        "window": [
+          "2026-12-16",
+          "2026-12-17",
+          "2026-12-18"
+        ],
+        "category": "RIESGO_72H_INCOMPLETO",
+        "complete": false,
+        "missing_dates": [
+          "2026-12-16",
+          "2026-12-17",
+          "2026-12-18"
+        ],
+        "lambs": null
+      },
+      "cross_status": "FUERA_DE_PARICION"
+    },
+    {
+      "date": "2026-12-17",
+      "risk_category": "NO_DETERMINADO",
+      "display_risk_category": "RIESGO PENDIENTE DE REVISIÓN",
+      "ci_min": null,
+      "ci_max": null,
+      "ci_interval": "NO DETERMINADO",
+      "ci_unit": "kJ/m2/h",
+      "confidence": 0.0,
+      "requires_review": true,
+      "automatic_use": false,
+      "image_url": "https://www.inia.uy/sites/default/files/gras/contenidogras/Reportes/agroclima/AlertaOvinos/WRF/Chill_wrf20261217.png",
+      "expected_ewes_lambing": null,
+      "expected_lambs_born": null,
+      "lambs_in_first_72h_on_date": 0.0,
+      "modules": [
+        {
+          "code": "INTENSIVO",
+          "name": "INTENSIVO",
+          "expected_ewes_lambing": null,
+          "expected_lambs_born": null,
+          "lambs_in_first_72h_on_date": 0.0,
+          "in_lambing_window": false
+        },
+        {
+          "code": "DOHNE",
+          "name": "MERINO DOHNE",
+          "expected_ewes_lambing": null,
+          "expected_lambs_born": null,
+          "lambs_in_first_72h_on_date": 0.0,
+          "in_lambing_window": false
+        },
+        {
+          "code": "MA",
+          "name": "MERINO AUSTRALIANO",
+          "expected_ewes_lambing": null,
+          "expected_lambs_born": null,
+          "lambs_in_first_72h_on_date": 0.0,
+          "in_lambing_window": false
+        }
+      ],
+      "cohort_72h": {
+        "description": "Corderos esperados expuestos a condiciones ambientales de riesgo durante sus primeras 72 horas.",
+        "window": [
+          "2026-12-17",
+          "2026-12-18",
+          "2026-12-19"
+        ],
+        "category": "RIESGO_72H_INCOMPLETO",
+        "complete": false,
+        "missing_dates": [
+          "2026-12-17",
+          "2026-12-18"
+        ],
+        "lambs": null
+      },
+      "cross_status": "FUERA_DE_PARICION"
+    },
+    {
+      "date": "2026-12-18",
+      "risk_category": "NO_DETERMINADO",
+      "display_risk_category": "RIESGO PENDIENTE DE REVISIÓN",
+      "ci_min": null,
+      "ci_max": null,
+      "ci_interval": "NO DETERMINADO",
+      "ci_unit": "kJ/m2/h",
+      "confidence": 0.0,
+      "requires_review": true,
+      "automatic_use": false,
+      "image_url": "https://www.inia.uy/sites/default/files/gras/contenidogras/Reportes/agroclima/AlertaOvinos/WRF/Chill_wrf20261218.png",
+      "expected_ewes_lambing": null,
+      "expected_lambs_born": null,
+      "lambs_in_first_72h_on_date": 0.0,
+      "modules": [
+        {
+          "code": "INTENSIVO",
+          "name": "INTENSIVO",
+          "expected_ewes_lambing": null,
+          "expected_lambs_born": null,
+          "lambs_in_first_72h_on_date": 0.0,
+          "in_lambing_window": false
+        },
+        {
+          "code": "DOHNE",
+          "name": "MERINO DOHNE",
+          "expected_ewes_lambing": null,
+          "expected_lambs_born": null,
+          "lambs_in_first_72h_on_date": 0.0,
+          "in_lambing_window": false
+        },
+        {
+          "code": "MA",
+          "name": "MERINO AUSTRALIANO",
+          "expected_ewes_lambing": null,
+          "expected_lambs_born": null,
+          "lambs_in_first_72h_on_date": 0.0,
+          "in_lambing_window": false
+        }
+      ],
+      "cohort_72h": {
+        "description": "Corderos esperados expuestos a condiciones ambientales de riesgo durante sus primeras 72 horas.",
+        "window": [
+          "2026-12-18",
+          "2026-12-19",
+          "2026-12-20"
+        ],
+        "category": "RIESGO_72H_INCOMPLETO",
+        "complete": false,
+        "missing_dates": [
+          "2026-12-18",
+          "2026-12-20"
+        ],
+        "lambs": null
+      },
+      "cross_status": "FUERA_DE_PARICION"
+    },
+    {
+      "date": "2026-12-19",
       "risk_category": "SIN_RIESGO",
       "display_risk_category": "SIN_RIESGO",
       "ci_min": null,
       "ci_max": 900.0,
       "ci_interval": "< 900",
       "ci_unit": "kJ/m2/h",
-      "confidence": 0.9,
-      "requires_review": false,
-      "automatic_use": true,
-      "image_url": "https://www.inia.uy/sites/default/files/gras/contenidogras/Reportes/agroclima/AlertaOvinos/WRF/Chill_wrf20261014.png",
-      "expected_ewes_lambing": 4.2293,
-      "expected_lambs_born": 4.6945,
-      "lambs_in_first_72h_on_date": 14.0918,
-      "modules": [
-        {
-          "code": "INTENSIVO",
-          "name": "INTENSIVO",
-          "expected_ewes_lambing": null,
-          "expected_lambs_born": null,
-          "lambs_in_first_72h_on_date": 0.0,
-          "in_lambing_window": false
-        },
-        {
-          "code": "DOHNE",
-          "name": "MERINO DOHNE",
-          "expected_ewes_lambing": null,
-          "expected_lambs_born": null,
-          "lambs_in_first_72h_on_date": 0.0083,
-          "in_lambing_window": false
-        },
-        {
-          "code": "MA",
-          "name": "MERINO AUSTRALIANO",
-          "expected_ewes_lambing": 4.2293,
-          "expected_lambs_born": 4.6945,
-          "lambs_in_first_72h_on_date": 14.0835,
-          "in_lambing_window": true
-        }
-      ],
-      "cohort_72h": {
-        "description": "Corderos esperados expuestos a condiciones ambientales de riesgo durante sus primeras 72 horas.",
-        "window": [
-          "2026-10-14",
-          "2026-10-15",
-          "2026-10-16"
-        ],
-        "category": "BAJO",
-        "complete": true,
-        "missing_dates": [],
-        "lambs": 4.6945
-      },
-      "cross_status": "OK"
-    },
-    {
-      "date": "2026-10-15",
-      "risk_category": "BAJO",
-      "display_risk_category": "BAJO",
-      "ci_min": 900.0,
-      "ci_max": 1000.0,
-      "ci_interval": "900–1000",
-      "ci_unit": "kJ/m2/h",
       "confidence": 0.75,
       "requires_review": false,
       "automatic_use": true,
-      "image_url": "https://www.inia.uy/sites/default/files/gras/contenidogras/Reportes/agroclima/AlertaOvinos/WRF/Chill_wrf20261015.png",
-      "expected_ewes_lambing": 4.2017,
-      "expected_lambs_born": 4.6639,
-      "lambs_in_first_72h_on_date": 14.0529,
+      "image_url": "https://www.inia.uy/sites/default/files/gras/contenidogras/Reportes/agroclima/AlertaOvinos/WRF_mini/Min_4.png",
+      "expected_ewes_lambing": null,
+      "expected_lambs_born": null,
+      "lambs_in_first_72h_on_date": 0.0,
       "modules": [
         {
           "code": "INTENSIVO",
@@ -172,153 +292,44 @@
         {
           "code": "MA",
           "name": "MERINO AUSTRALIANO",
-          "expected_ewes_lambing": 4.2017,
-          "expected_lambs_born": 4.6639,
-          "lambs_in_first_72h_on_date": 14.0529,
-          "in_lambing_window": true
+          "expected_ewes_lambing": null,
+          "expected_lambs_born": null,
+          "lambs_in_first_72h_on_date": 0.0,
+          "in_lambing_window": false
         }
       ],
       "cohort_72h": {
         "description": "Corderos esperados expuestos a condiciones ambientales de riesgo durante sus primeras 72 horas.",
         "window": [
-          "2026-10-15",
-          "2026-10-16",
-          "2026-10-17"
-        ],
-        "category": "BAJO",
-        "complete": true,
-        "missing_dates": [],
-        "lambs": 4.6639
-      },
-      "cross_status": "OK"
-    },
-    {
-      "date": "2026-10-16",
-      "risk_category": "BAJO",
-      "display_risk_category": "BAJO",
-      "ci_min": 900.0,
-      "ci_max": 1000.0,
-      "ci_interval": "900–1000",
-      "ci_unit": "kJ/m2/h",
-      "confidence": 0.9,
-      "requires_review": false,
-      "automatic_use": true,
-      "image_url": "https://www.inia.uy/sites/default/files/gras/contenidogras/Reportes/agroclima/AlertaOvinos/WRF/Chill_wrf20261016.png",
-      "expected_ewes_lambing": 4.1467,
-      "expected_lambs_born": 4.6029,
-      "lambs_in_first_72h_on_date": 13.9613,
-      "modules": [
-        {
-          "code": "INTENSIVO",
-          "name": "INTENSIVO",
-          "expected_ewes_lambing": null,
-          "expected_lambs_born": null,
-          "lambs_in_first_72h_on_date": 0.0,
-          "in_lambing_window": false
-        },
-        {
-          "code": "DOHNE",
-          "name": "MERINO DOHNE",
-          "expected_ewes_lambing": null,
-          "expected_lambs_born": null,
-          "lambs_in_first_72h_on_date": 0.0,
-          "in_lambing_window": false
-        },
-        {
-          "code": "MA",
-          "name": "MERINO AUSTRALIANO",
-          "expected_ewes_lambing": 4.1467,
-          "expected_lambs_born": 4.6029,
-          "lambs_in_first_72h_on_date": 13.9613,
-          "in_lambing_window": true
-        }
-      ],
-      "cohort_72h": {
-        "description": "Corderos esperados expuestos a condiciones ambientales de riesgo durante sus primeras 72 horas.",
-        "window": [
-          "2026-10-16",
-          "2026-10-17",
-          "2026-10-18"
-        ],
-        "category": "MEDIO",
-        "complete": true,
-        "missing_dates": [],
-        "lambs": 4.6029
-      },
-      "cross_status": "OK"
-    },
-    {
-      "date": "2026-10-17",
-      "risk_category": "BAJO",
-      "display_risk_category": "BAJO",
-      "ci_min": 900.0,
-      "ci_max": 1000.0,
-      "ci_interval": "900–1000",
-      "ci_unit": "kJ/m2/h",
-      "confidence": 0.9,
-      "requires_review": false,
-      "automatic_use": true,
-      "image_url": "https://www.inia.uy/sites/default/files/gras/contenidogras/Reportes/agroclima/AlertaOvinos/WRF/Chill_wrf20261017.png",
-      "expected_ewes_lambing": 4.0495,
-      "expected_lambs_born": 4.495,
-      "lambs_in_first_72h_on_date": 13.7618,
-      "modules": [
-        {
-          "code": "INTENSIVO",
-          "name": "INTENSIVO",
-          "expected_ewes_lambing": null,
-          "expected_lambs_born": null,
-          "lambs_in_first_72h_on_date": 0.0,
-          "in_lambing_window": false
-        },
-        {
-          "code": "DOHNE",
-          "name": "MERINO DOHNE",
-          "expected_ewes_lambing": null,
-          "expected_lambs_born": null,
-          "lambs_in_first_72h_on_date": 0.0,
-          "in_lambing_window": false
-        },
-        {
-          "code": "MA",
-          "name": "MERINO AUSTRALIANO",
-          "expected_ewes_lambing": 4.0495,
-          "expected_lambs_born": 4.495,
-          "lambs_in_first_72h_on_date": 13.7618,
-          "in_lambing_window": true
-        }
-      ],
-      "cohort_72h": {
-        "description": "Corderos esperados expuestos a condiciones ambientales de riesgo durante sus primeras 72 horas.",
-        "window": [
-          "2026-10-17",
-          "2026-10-18",
-          "2026-10-19"
+          "2026-12-19",
+          "2026-12-20",
+          "2026-12-21"
         ],
         "category": "RIESGO_72H_INCOMPLETO",
         "complete": false,
         "missing_dates": [
-          "2026-10-19"
+          "2026-12-20",
+          "2026-12-21"
         ],
-        "lambs": 4.495
+        "lambs": null
       },
-      "cross_status": "OK"
+      "cross_status": "FUERA_DE_PARICION"
     },
     {
-      "date": "2026-10-18",
-      "risk_category": "MEDIO",
-      "display_risk_category": "MEDIO",
-      "ci_min": 1000.0,
-      "ci_max": 1100.0,
-      "ci_interval": "1000–1100",
+      "date": "2026-12-20",
+      "risk_category": "NO_DETERMINADO",
+      "display_risk_category": "RIESGO PENDIENTE DE REVISIÓN",
+      "ci_min": null,
+      "ci_max": null,
+      "ci_interval": "NO DETERMINADO",
       "ci_unit": "kJ/m2/h",
-      "confidence": 0.9,
-      "requires_review": false,
-      "automatic_use": true,
-      "image_url": "https://www.inia.uy/sites/default/files/gras/contenidogras/Reportes/agroclima/AlertaOvinos/WRF/Chill_wrf20261018.png",
-      "expected_ewes_lambing": 3.9099,
-      "expected_lambs_born": 4.34,
-      "lambs_in_first_72h_on_date": 13.4379,
+      "confidence": 0.0,
+      "requires_review": true,
+      "automatic_use": false,
+      "image_url": "https://www.inia.uy/sites/default/files/gras/contenidogras/Reportes/agroclima/AlertaOvinos/WRF/Chill_wrf20261220.png",
+      "expected_ewes_lambing": null,
+      "expected_lambs_born": null,
+      "lambs_in_first_72h_on_date": 0.0,
       "modules": [
         {
           "code": "INTENSIVO",
@@ -339,41 +350,42 @@
         {
           "code": "MA",
           "name": "MERINO AUSTRALIANO",
-          "expected_ewes_lambing": 3.9099,
-          "expected_lambs_born": 4.34,
-          "lambs_in_first_72h_on_date": 13.4379,
-          "in_lambing_window": true
+          "expected_ewes_lambing": null,
+          "expected_lambs_born": null,
+          "lambs_in_first_72h_on_date": 0.0,
+          "in_lambing_window": false
         }
       ],
       "cohort_72h": {
         "description": "Corderos esperados expuestos a condiciones ambientales de riesgo durante sus primeras 72 horas.",
         "window": [
-          "2026-10-18",
-          "2026-10-19",
-          "2026-10-20"
+          "2026-12-20",
+          "2026-12-21",
+          "2026-12-22"
         ],
         "category": "RIESGO_72H_INCOMPLETO",
         "complete": false,
         "missing_dates": [
-          "2026-10-19",
-          "2026-10-20"
+          "2026-12-20",
+          "2026-12-21",
+          "2026-12-22"
         ],
-        "lambs": 4.34
+        "lambs": null
       },
-      "cross_status": "OK"
+      "cross_status": "FUERA_DE_PARICION"
     }
   ],
   "unique_72h_exposure": {
     "description": "Corderos esperados expuestos a condiciones ambientales de riesgo durante sus primeras 72 horas.",
     "status": "OK",
-    "cohorts_counted": 5,
+    "cohorts_counted": 0,
     "rule": "Cada cohorte prevista para el día D se evalúa en D, D+1 y D+2 y se cuenta una sola vez bajo su categoría máxima.",
     "SIN_RIESGO": 0.0,
-    "BAJO": 9.3584,
-    "MEDIO": 4.6029,
+    "BAJO": 0.0,
+    "MEDIO": 0.0,
     "ALTO": 0.0,
     "CRITICO": 0.0,
-    "RIESGO_72H_INCOMPLETO": 8.835,
+    "RIESGO_72H_INCOMPLETO": 0.0,
     "by_module": {
       "INTENSIVO": {
         "SIN_RIESGO": 0.0,
@@ -393,11 +405,11 @@
       },
       "MA": {
         "SIN_RIESGO": 0.0,
-        "BAJO": 9.3584,
-        "MEDIO": 4.6029,
+        "BAJO": 0.0,
+        "MEDIO": 0.0,
         "ALTO": 0.0,
         "CRITICO": 0.0,
-        "RIESGO_72H_INCOMPLETO": 8.835
+        "RIESGO_72H_INCOMPLETO": 0.0
       }
     }
   },
