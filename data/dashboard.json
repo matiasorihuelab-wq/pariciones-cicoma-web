@@ -2,7 +2,7 @@
   "schema_version": "3.5.0",
   "data_mode": "OPERATIONAL",
   "data_notice": "DATOS ACTUALIZADOS AUTOMÁTICAMENTE DESDE LOS REGISTROS OPERATIVOS",
-  "generated_at": "2026-12-16T21:04:12.912066-03:00",
+  "generated_at": "2026-12-16T21:04:38.855845-03:00",
   "max_age_minutes": 60,
   "system_health": {
     "state": "OJO",
@@ -34,7 +34,7 @@
       "unclassified": 7,
       "total": 20
     },
-    "generated_at": "2026-12-16T21:04:12.912066-03:00",
+    "generated_at": "2026-12-16T21:04:38.855845-03:00",
     "max_age_minutes": 60
   },
   "timezone": "America/Montevideo",
@@ -4766,42 +4766,42 @@
     "daily": [
       {
         "date": "2026-12-16",
-        "risk_category": "NO_DETERMINADO",
-        "display_risk_category": "RIESGO PENDIENTE DE REVISIÓN",
+        "risk_category": "SIN_RIESGO",
+        "display_risk_category": "SIN_RIESGO",
         "total_exposed": 0.0,
         "by_lot": {
           "INTENSIVO": 0.0,
           "DOHNE": 0.0,
           "MA": 0.0
         },
-        "cohort_72h_complete": false,
-        "cohort_72h_category": "RIESGO_72H_INCOMPLETO"
+        "cohort_72h_complete": true,
+        "cohort_72h_category": "SIN_RIESGO"
       },
       {
         "date": "2026-12-17",
-        "risk_category": "NO_DETERMINADO",
-        "display_risk_category": "RIESGO PENDIENTE DE REVISIÓN",
+        "risk_category": "SIN_RIESGO",
+        "display_risk_category": "SIN_RIESGO",
         "total_exposed": 0.0,
         "by_lot": {
           "INTENSIVO": 0.0,
           "DOHNE": 0.0,
           "MA": 0.0
         },
-        "cohort_72h_complete": false,
-        "cohort_72h_category": "RIESGO_72H_INCOMPLETO"
+        "cohort_72h_complete": true,
+        "cohort_72h_category": "SIN_RIESGO"
       },
       {
         "date": "2026-12-18",
-        "risk_category": "NO_DETERMINADO",
-        "display_risk_category": "RIESGO PENDIENTE DE REVISIÓN",
+        "risk_category": "SIN_RIESGO",
+        "display_risk_category": "SIN_RIESGO",
         "total_exposed": 0.0,
         "by_lot": {
           "INTENSIVO": 0.0,
           "DOHNE": 0.0,
           "MA": 0.0
         },
-        "cohort_72h_complete": false,
-        "cohort_72h_category": "RIESGO_72H_INCOMPLETO"
+        "cohort_72h_complete": true,
+        "cohort_72h_category": "SIN_RIESGO"
       },
       {
         "date": "2026-12-19",
@@ -4818,8 +4818,8 @@
       },
       {
         "date": "2026-12-20",
-        "risk_category": "NO_DETERMINADO",
-        "display_risk_category": "RIESGO PENDIENTE DE REVISIÓN",
+        "risk_category": "SIN_RIESGO",
+        "display_risk_category": "SIN_RIESGO",
         "total_exposed": 0.0,
         "by_lot": {
           "INTENSIVO": 0.0,
@@ -4884,21 +4884,17 @@
           "in_lambing_window": false,
           "curve": "ADJUSTED",
           "basis": "EXPECTED",
-          "risk_d": null,
-          "risk_d1": null,
-          "risk_d2": null,
+          "risk_d": "SIN_RIESGO",
+          "risk_d1": "SIN_RIESGO",
+          "risk_d2": "SIN_RIESGO",
           "window": [
             "2026-12-16",
             "2026-12-17",
             "2026-12-18"
           ],
-          "max_risk": "RIESGO_72H_INCOMPLETO",
-          "complete": false,
-          "missing_dates": [
-            "2026-12-16",
-            "2026-12-17",
-            "2026-12-18"
-          ]
+          "max_risk": "SIN_RIESGO",
+          "complete": true,
+          "missing_dates": []
         },
         {
           "date": "2026-12-17",
@@ -4910,20 +4906,17 @@
           "in_lambing_window": false,
           "curve": "ADJUSTED",
           "basis": "EXPECTED",
-          "risk_d": null,
-          "risk_d1": null,
+          "risk_d": "SIN_RIESGO",
+          "risk_d1": "SIN_RIESGO",
           "risk_d2": "SIN_RIESGO",
           "window": [
             "2026-12-17",
             "2026-12-18",
             "2026-12-19"
           ],
-          "max_risk": "RIESGO_72H_INCOMPLETO",
-          "complete": false,
-          "missing_dates": [
-            "2026-12-17",
-            "2026-12-18"
-          ]
+          "max_risk": "SIN_RIESGO",
+          "complete": true,
+          "missing_dates": []
         },
         {
           "date": "2026-12-18",
@@ -4935,20 +4928,17 @@
           "in_lambing_window": false,
           "curve": "ADJUSTED",
           "basis": "EXPECTED",
-          "risk_d": null,
+          "risk_d": "SIN_RIESGO",
           "risk_d1": "SIN_RIESGO",
-          "risk_d2": null,
+          "risk_d2": "SIN_RIESGO",
           "window": [
             "2026-12-18",
             "2026-12-19",
             "2026-12-20"
           ],
-          "max_risk": "RIESGO_72H_INCOMPLETO",
-          "complete": false,
-          "missing_dates": [
-            "2026-12-18",
-            "2026-12-20"
-          ]
+          "max_risk": "SIN_RIESGO",
+          "complete": true,
+          "missing_dates": []
         },
         {
           "date": "2026-12-19",
@@ -4961,7 +4951,7 @@
           "curve": "ADJUSTED",
           "basis": "EXPECTED",
           "risk_d": "SIN_RIESGO",
-          "risk_d1": null,
+          "risk_d1": "SIN_RIESGO",
           "risk_d2": null,
           "window": [
             "2026-12-19",
@@ -4971,7 +4961,6 @@
           "max_risk": "RIESGO_72H_INCOMPLETO",
           "complete": false,
           "missing_dates": [
-            "2026-12-20",
             "2026-12-21"
           ]
         },
@@ -4985,7 +4974,7 @@
           "in_lambing_window": false,
           "curve": "ADJUSTED",
           "basis": "EXPECTED",
-          "risk_d": null,
+          "risk_d": "SIN_RIESGO",
           "risk_d1": null,
           "risk_d2": null,
           "window": [
@@ -4996,7 +4985,6 @@
           "max_risk": "RIESGO_72H_INCOMPLETO",
           "complete": false,
           "missing_dates": [
-            "2026-12-20",
             "2026-12-21",
             "2026-12-22"
           ]
@@ -5011,21 +4999,17 @@
           "in_lambing_window": false,
           "curve": "ADJUSTED",
           "basis": "EXPECTED",
-          "risk_d": null,
-          "risk_d1": null,
-          "risk_d2": null,
+          "risk_d": "SIN_RIESGO",
+          "risk_d1": "SIN_RIESGO",
+          "risk_d2": "SIN_RIESGO",
           "window": [
             "2026-12-16",
             "2026-12-17",
             "2026-12-18"
           ],
-          "max_risk": "RIESGO_72H_INCOMPLETO",
-          "complete": false,
-          "missing_dates": [
-            "2026-12-16",
-            "2026-12-17",
-            "2026-12-18"
-          ]
+          "max_risk": "SIN_RIESGO",
+          "complete": true,
+          "missing_dates": []
         },
         {
           "date": "2026-12-17",
@@ -5037,20 +5021,17 @@
           "in_lambing_window": false,
           "curve": "ADJUSTED",
           "basis": "EXPECTED",
-          "risk_d": null,
-          "risk_d1": null,
+          "risk_d": "SIN_RIESGO",
+          "risk_d1": "SIN_RIESGO",
           "risk_d2": "SIN_RIESGO",
           "window": [
             "2026-12-17",
             "2026-12-18",
             "2026-12-19"
           ],
-          "max_risk": "RIESGO_72H_INCOMPLETO",
-          "complete": false,
-          "missing_dates": [
-            "2026-12-17",
-            "2026-12-18"
-          ]
+          "max_risk": "SIN_RIESGO",
+          "complete": true,
+          "missing_dates": []
         },
         {
           "date": "2026-12-18",
@@ -5062,20 +5043,17 @@
           "in_lambing_window": false,
           "curve": "ADJUSTED",
           "basis": "EXPECTED",
-          "risk_d": null,
+          "risk_d": "SIN_RIESGO",
           "risk_d1": "SIN_RIESGO",
-          "risk_d2": null,
+          "risk_d2": "SIN_RIESGO",
           "window": [
             "2026-12-18",
             "2026-12-19",
             "2026-12-20"
           ],
-          "max_risk": "RIESGO_72H_INCOMPLETO",
-          "complete": false,
-          "missing_dates": [
-            "2026-12-18",
-            "2026-12-20"
-          ]
+          "max_risk": "SIN_RIESGO",
+          "complete": true,
+          "missing_dates": []
         },
         {
           "date": "2026-12-19",
@@ -5088,7 +5066,7 @@
           "curve": "ADJUSTED",
           "basis": "EXPECTED",
           "risk_d": "SIN_RIESGO",
-          "risk_d1": null,
+          "risk_d1": "SIN_RIESGO",
           "risk_d2": null,
           "window": [
             "2026-12-19",
@@ -5098,7 +5076,6 @@
           "max_risk": "RIESGO_72H_INCOMPLETO",
           "complete": false,
           "missing_dates": [
-            "2026-12-20",
             "2026-12-21"
           ]
         },
@@ -5112,7 +5089,7 @@
           "in_lambing_window": false,
           "curve": "ADJUSTED",
           "basis": "EXPECTED",
-          "risk_d": null,
+          "risk_d": "SIN_RIESGO",
           "risk_d1": null,
           "risk_d2": null,
           "window": [
@@ -5123,7 +5100,6 @@
           "max_risk": "RIESGO_72H_INCOMPLETO",
           "complete": false,
           "missing_dates": [
-            "2026-12-20",
             "2026-12-21",
             "2026-12-22"
           ]
@@ -5138,21 +5114,17 @@
           "in_lambing_window": false,
           "curve": "ORIGINAL",
           "basis": "EXPECTED",
-          "risk_d": null,
-          "risk_d1": null,
-          "risk_d2": null,
+          "risk_d": "SIN_RIESGO",
+          "risk_d1": "SIN_RIESGO",
+          "risk_d2": "SIN_RIESGO",
           "window": [
             "2026-12-16",
             "2026-12-17",
             "2026-12-18"
           ],
-          "max_risk": "RIESGO_72H_INCOMPLETO",
-          "complete": false,
-          "missing_dates": [
-            "2026-12-16",
-            "2026-12-17",
-            "2026-12-18"
-          ]
+          "max_risk": "SIN_RIESGO",
+          "complete": true,
+          "missing_dates": []
         },
         {
           "date": "2026-12-17",
@@ -5164,20 +5136,17 @@
           "in_lambing_window": false,
           "curve": "ORIGINAL",
           "basis": "EXPECTED",
-          "risk_d": null,
-          "risk_d1": null,
+          "risk_d": "SIN_RIESGO",
+          "risk_d1": "SIN_RIESGO",
           "risk_d2": "SIN_RIESGO",
           "window": [
             "2026-12-17",
             "2026-12-18",
             "2026-12-19"
           ],
-          "max_risk": "RIESGO_72H_INCOMPLETO",
-          "complete": false,
-          "missing_dates": [
-            "2026-12-17",
-            "2026-12-18"
-          ]
+          "max_risk": "SIN_RIESGO",
+          "complete": true,
+          "missing_dates": []
         },
         {
           "date": "2026-12-18",
@@ -5189,20 +5158,17 @@
           "in_lambing_window": false,
           "curve": "ORIGINAL",
           "basis": "EXPECTED",
-          "risk_d": null,
+          "risk_d": "SIN_RIESGO",
           "risk_d1": "SIN_RIESGO",
-          "risk_d2": null,
+          "risk_d2": "SIN_RIESGO",
           "window": [
             "2026-12-18",
             "2026-12-19",
             "2026-12-20"
           ],
-          "max_risk": "RIESGO_72H_INCOMPLETO",
-          "complete": false,
-          "missing_dates": [
-            "2026-12-18",
-            "2026-12-20"
-          ]
+          "max_risk": "SIN_RIESGO",
+          "complete": true,
+          "missing_dates": []
         },
         {
           "date": "2026-12-19",
@@ -5215,7 +5181,7 @@
           "curve": "ORIGINAL",
           "basis": "EXPECTED",
           "risk_d": "SIN_RIESGO",
-          "risk_d1": null,
+          "risk_d1": "SIN_RIESGO",
           "risk_d2": null,
           "window": [
             "2026-12-19",
@@ -5225,7 +5191,6 @@
           "max_risk": "RIESGO_72H_INCOMPLETO",
           "complete": false,
           "missing_dates": [
-            "2026-12-20",
             "2026-12-21"
           ]
         },
@@ -5239,7 +5204,7 @@
           "in_lambing_window": false,
           "curve": "ORIGINAL",
           "basis": "EXPECTED",
-          "risk_d": null,
+          "risk_d": "SIN_RIESGO",
           "risk_d1": null,
           "risk_d2": null,
           "window": [
@@ -5250,7 +5215,6 @@
           "max_risk": "RIESGO_72H_INCOMPLETO",
           "complete": false,
           "missing_dates": [
-            "2026-12-20",
             "2026-12-21",
             "2026-12-22"
           ]
@@ -6250,10 +6214,10 @@
       "latitude": null,
       "longitude": null
     },
-    "analyzed_at": "2026-12-16T04:50:10.031822+00:00",
+    "analyzed_at": "2026-12-16T23:10:01.112128+00:00",
     "forecast_run_date": "2026-12-16",
-    "imported_at": "2026-12-16T12:24:00.949122-03:00",
-    "forecast_age_hours": 10.56,
+    "imported_at": "2026-12-16T21:04:38.802289-03:00",
+    "forecast_age_hours": 0.91,
     "update_status": {
       "state": "ACTUALIZADO",
       "stale": false,
@@ -6324,16 +6288,16 @@
     "days": [
       {
         "date": "2026-12-16",
-        "risk_category": "NO_DETERMINADO",
-        "display_risk_category": "RIESGO PENDIENTE DE REVISIÓN",
+        "risk_category": "SIN_RIESGO",
+        "display_risk_category": "SIN_RIESGO",
         "ci_min": null,
-        "ci_max": null,
-        "ci_interval": "NO DETERMINADO",
+        "ci_max": 900.0,
+        "ci_interval": "< 900",
         "ci_unit": "kJ/m2/h",
-        "confidence": 0.0,
-        "requires_review": true,
-        "automatic_use": false,
-        "image_url": "https://www.inia.uy/sites/default/files/gras/contenidogras/Reportes/agroclima/AlertaOvinos/WRF/Chill_wrf20261216.png",
+        "confidence": 0.75,
+        "requires_review": false,
+        "automatic_use": true,
+        "image_url": "https://www.inia.uy/sites/default/files/gras/contenidogras/Reportes/agroclima/AlertaOvinos/WRF_mini/Min_0.png",
         "expected_ewes_lambing": null,
         "expected_lambs_born": null,
         "lambs_in_first_72h_on_date": 0.0,
@@ -6370,29 +6334,25 @@
             "2026-12-17",
             "2026-12-18"
           ],
-          "category": "RIESGO_72H_INCOMPLETO",
-          "complete": false,
-          "missing_dates": [
-            "2026-12-16",
-            "2026-12-17",
-            "2026-12-18"
-          ],
+          "category": "SIN_RIESGO",
+          "complete": true,
+          "missing_dates": [],
           "lambs": null
         },
         "cross_status": "FUERA_DE_PARICION"
       },
       {
         "date": "2026-12-17",
-        "risk_category": "NO_DETERMINADO",
-        "display_risk_category": "RIESGO PENDIENTE DE REVISIÓN",
+        "risk_category": "SIN_RIESGO",
+        "display_risk_category": "SIN_RIESGO",
         "ci_min": null,
-        "ci_max": null,
-        "ci_interval": "NO DETERMINADO",
+        "ci_max": 900.0,
+        "ci_interval": "< 900",
         "ci_unit": "kJ/m2/h",
-        "confidence": 0.0,
-        "requires_review": true,
-        "automatic_use": false,
-        "image_url": "https://www.inia.uy/sites/default/files/gras/contenidogras/Reportes/agroclima/AlertaOvinos/WRF/Chill_wrf20261217.png",
+        "confidence": 0.75,
+        "requires_review": false,
+        "automatic_use": true,
+        "image_url": "https://www.inia.uy/sites/default/files/gras/contenidogras/Reportes/agroclima/AlertaOvinos/WRF_mini/Min_1.png",
         "expected_ewes_lambing": null,
         "expected_lambs_born": null,
         "lambs_in_first_72h_on_date": 0.0,
@@ -6429,28 +6389,25 @@
             "2026-12-18",
             "2026-12-19"
           ],
-          "category": "RIESGO_72H_INCOMPLETO",
-          "complete": false,
-          "missing_dates": [
-            "2026-12-17",
-            "2026-12-18"
-          ],
+          "category": "SIN_RIESGO",
+          "complete": true,
+          "missing_dates": [],
           "lambs": null
         },
         "cross_status": "FUERA_DE_PARICION"
       },
       {
         "date": "2026-12-18",
-        "risk_category": "NO_DETERMINADO",
-        "display_risk_category": "RIESGO PENDIENTE DE REVISIÓN",
+        "risk_category": "SIN_RIESGO",
+        "display_risk_category": "SIN_RIESGO",
         "ci_min": null,
-        "ci_max": null,
-        "ci_interval": "NO DETERMINADO",
+        "ci_max": 900.0,
+        "ci_interval": "< 900",
         "ci_unit": "kJ/m2/h",
-        "confidence": 0.0,
-        "requires_review": true,
-        "automatic_use": false,
-        "image_url": "https://www.inia.uy/sites/default/files/gras/contenidogras/Reportes/agroclima/AlertaOvinos/WRF/Chill_wrf20261218.png",
+        "confidence": 0.75,
+        "requires_review": false,
+        "automatic_use": true,
+        "image_url": "https://www.inia.uy/sites/default/files/gras/contenidogras/Reportes/agroclima/AlertaOvinos/WRF_mini/Min_2.png",
         "expected_ewes_lambing": null,
         "expected_lambs_born": null,
         "lambs_in_first_72h_on_date": 0.0,
@@ -6487,18 +6444,72 @@
             "2026-12-19",
             "2026-12-20"
           ],
-          "category": "RIESGO_72H_INCOMPLETO",
-          "complete": false,
-          "missing_dates": [
-            "2026-12-18",
-            "2026-12-20"
-          ],
+          "category": "SIN_RIESGO",
+          "complete": true,
+          "missing_dates": [],
           "lambs": null
         },
         "cross_status": "FUERA_DE_PARICION"
       },
       {
         "date": "2026-12-19",
+        "risk_category": "SIN_RIESGO",
+        "display_risk_category": "SIN_RIESGO",
+        "ci_min": null,
+        "ci_max": 900.0,
+        "ci_interval": "< 900",
+        "ci_unit": "kJ/m2/h",
+        "confidence": 0.75,
+        "requires_review": false,
+        "automatic_use": true,
+        "image_url": "https://www.inia.uy/sites/default/files/gras/contenidogras/Reportes/agroclima/AlertaOvinos/WRF_mini/Min_3.png",
+        "expected_ewes_lambing": null,
+        "expected_lambs_born": null,
+        "lambs_in_first_72h_on_date": 0.0,
+        "modules": [
+          {
+            "code": "INTENSIVO",
+            "name": "INTENSIVO",
+            "expected_ewes_lambing": null,
+            "expected_lambs_born": null,
+            "lambs_in_first_72h_on_date": 0.0,
+            "in_lambing_window": false
+          },
+          {
+            "code": "DOHNE",
+            "name": "MERINO DOHNE",
+            "expected_ewes_lambing": null,
+            "expected_lambs_born": null,
+            "lambs_in_first_72h_on_date": 0.0,
+            "in_lambing_window": false
+          },
+          {
+            "code": "MA",
+            "name": "MERINO AUSTRALIANO",
+            "expected_ewes_lambing": null,
+            "expected_lambs_born": null,
+            "lambs_in_first_72h_on_date": 0.0,
+            "in_lambing_window": false
+          }
+        ],
+        "cohort_72h": {
+          "description": "Corderos esperados expuestos a condiciones ambientales de riesgo durante sus primeras 72 horas.",
+          "window": [
+            "2026-12-19",
+            "2026-12-20",
+            "2026-12-21"
+          ],
+          "category": "RIESGO_72H_INCOMPLETO",
+          "complete": false,
+          "missing_dates": [
+            "2026-12-21"
+          ],
+          "lambs": null
+        },
+        "cross_status": "FUERA_DE_PARICION"
+      },
+      {
+        "date": "2026-12-20",
         "risk_category": "SIN_RIESGO",
         "display_risk_category": "SIN_RIESGO",
         "ci_min": null,
@@ -6541,64 +6552,6 @@
         "cohort_72h": {
           "description": "Corderos esperados expuestos a condiciones ambientales de riesgo durante sus primeras 72 horas.",
           "window": [
-            "2026-12-19",
-            "2026-12-20",
-            "2026-12-21"
-          ],
-          "category": "RIESGO_72H_INCOMPLETO",
-          "complete": false,
-          "missing_dates": [
-            "2026-12-20",
-            "2026-12-21"
-          ],
-          "lambs": null
-        },
-        "cross_status": "FUERA_DE_PARICION"
-      },
-      {
-        "date": "2026-12-20",
-        "risk_category": "NO_DETERMINADO",
-        "display_risk_category": "RIESGO PENDIENTE DE REVISIÓN",
-        "ci_min": null,
-        "ci_max": null,
-        "ci_interval": "NO DETERMINADO",
-        "ci_unit": "kJ/m2/h",
-        "confidence": 0.0,
-        "requires_review": true,
-        "automatic_use": false,
-        "image_url": "https://www.inia.uy/sites/default/files/gras/contenidogras/Reportes/agroclima/AlertaOvinos/WRF/Chill_wrf20261220.png",
-        "expected_ewes_lambing": null,
-        "expected_lambs_born": null,
-        "lambs_in_first_72h_on_date": 0.0,
-        "modules": [
-          {
-            "code": "INTENSIVO",
-            "name": "INTENSIVO",
-            "expected_ewes_lambing": null,
-            "expected_lambs_born": null,
-            "lambs_in_first_72h_on_date": 0.0,
-            "in_lambing_window": false
-          },
-          {
-            "code": "DOHNE",
-            "name": "MERINO DOHNE",
-            "expected_ewes_lambing": null,
-            "expected_lambs_born": null,
-            "lambs_in_first_72h_on_date": 0.0,
-            "in_lambing_window": false
-          },
-          {
-            "code": "MA",
-            "name": "MERINO AUSTRALIANO",
-            "expected_ewes_lambing": null,
-            "expected_lambs_born": null,
-            "lambs_in_first_72h_on_date": 0.0,
-            "in_lambing_window": false
-          }
-        ],
-        "cohort_72h": {
-          "description": "Corderos esperados expuestos a condiciones ambientales de riesgo durante sus primeras 72 horas.",
-          "window": [
             "2026-12-20",
             "2026-12-21",
             "2026-12-22"
@@ -6606,7 +6559,6 @@
           "category": "RIESGO_72H_INCOMPLETO",
           "complete": false,
           "missing_dates": [
-            "2026-12-20",
             "2026-12-21",
             "2026-12-22"
           ],
@@ -6661,25 +6613,25 @@
   },
   "chill_pariciones_summary": {
     "source": "INIA-GRAS, clasificación determinística propia",
-    "analyzed_at": "2026-12-16T04:50:10.031822+00:00",
-    "imported_at": "2026-12-16T12:24:00.949122-03:00",
+    "analyzed_at": "2026-12-16T23:10:01.112128+00:00",
+    "imported_at": "2026-12-16T21:04:38.802289-03:00",
     "update_status": "ACTUALIZADO",
     "product_cross_status": "OK",
     "dates": [
       {
         "date": "2026-12-16",
-        "risk_category": "NO_DETERMINADO",
-        "confidence": 0.0
+        "risk_category": "SIN_RIESGO",
+        "confidence": 0.75
       },
       {
         "date": "2026-12-17",
-        "risk_category": "NO_DETERMINADO",
-        "confidence": 0.0
+        "risk_category": "SIN_RIESGO",
+        "confidence": 0.75
       },
       {
         "date": "2026-12-18",
-        "risk_category": "NO_DETERMINADO",
-        "confidence": 0.0
+        "risk_category": "SIN_RIESGO",
+        "confidence": 0.75
       },
       {
         "date": "2026-12-19",
@@ -6688,8 +6640,8 @@
       },
       {
         "date": "2026-12-20",
-        "risk_category": "NO_DETERMINADO",
-        "confidence": 0.0
+        "risk_category": "SIN_RIESGO",
+        "confidence": 0.75
       }
     ]
   },
@@ -6717,7 +6669,7 @@
       "processed_at": "2026-09-16T03:30:15.569029Z",
       "status": "YA_PROCESADO"
     },
-    "last_sync_at": "2026-12-16T21:04:12.912066-03:00",
+    "last_sync_at": "2026-12-16T21:04:38.855845-03:00",
     "pending_operations": 1,
     "public_message": "Los datos pueden ajustarse si se recibe una corrección posterior."
   }
